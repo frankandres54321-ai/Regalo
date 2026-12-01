@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feliz cumpleaños, mi niña bonita ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--p:#f8d7e3;--pd:#e59ab8;--l:#e6dcf5;--c:#fff8f0;--g:#c9a24b;--t:#5a3a4a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;font-family:Quicksand,system-ui,sans-serif;color:var(--t);background:linear-gradient(160deg,#fff1f6,#f3eaff 50%,#fff8f0);line-height:1.7;overflow-x:hidden}
+body.lock{overflow:hidden;height:100%}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+h1,h2{font-family:"Great Vibes",cursive;font-weight:400;margin:0}
+h2{font-size:clamp(2.2rem,8vw,3.2rem);text-align:center;color:#c76a92}
+.sub{text-align:center;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.15rem;margin:0 0 28px}
+section{position:relative;z-index:1;max-width:920px;margin:auto;padding:64px 18px}
+.rv{opacity:0;transform:translateY(24px);transition:1s}.rv.in{opacity:1;transform:none}
+button{font:inherit;cursor:pointer;border:0;border-radius:99px;padding:12px 26px;color:#fff;background:linear-gradient(135deg,#e88fb2,#b99be0);box-shadow:0 6px 18px #e88fb255;transition:.3s}
+button:hover{transform:translateY(-2px) scale(1.03)}
+#cover{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(circle at 50% 30%,#fff 0,#fbe3ee 45%,#e6dcf5 100%);transition:opacity 1.6s,transform 1.6s}
+#cover.out{opacity:0;transform:scale(1.15);pointer-events:none}
+#cover h1{font-size:clamp(3rem,13vw,6.2rem);color:#c76a92;line-height:1.1;animation:fi 2.4s both}
+#cover p{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.3rem;max-width:480px;animation:fi 2.4s 1s both}
+#cover button{margin-top:22px;animation:fi 2.4s 2s both;font-size:1.1rem}
+@keyframes fi{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:6px;overflow-x:auto;padding:calc(8px + env(safe-area-inset-top,0px)) 10px 8px;background:#fff8f0cc;backdrop-filter:blur(8px);scrollbar-width:none}
+nav a{white-space:nowrap;color:#a05878;text-decoration:none;font-size:.85rem;padding:4px 12px;border-radius:99px;background:#f8d7e388}
+#mus{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;padding:10px 14px;font-size:.85rem}
+.paper{background:var(--c);border:1px solid #e8d9b5;border-radius:14px;padding:26px 22px;box-shadow:0 10px 30px #c76a9222;font-family:"Cormorant Garamond",serif;font-size:1.28rem;white-space:pre-wrap;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.flip{perspective:700px;height:130px;cursor:pointer}
+.flip>div{position:relative;width:100%;height:100%;transition:transform .8s;transform-style:preserve-3d}
+.flip.on>div{transform:rotateY(180deg)}
+.flip b,.flip i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;border-radius:16px;backface-visibility:hidden;font-style:normal;font-weight:400}
+.flip b{font-size:2.4rem;background:linear-gradient(135deg,#fde4ee,#e6dcf5);color:#d9779f;box-shadow:0 4px 14px #e59ab833}
+.flip i{transform:rotateY(180deg);background:var(--c);border:1px solid var(--g);font-size:.95rem}
+.card{background:#ffffffb8;border:1px solid #f1cfe0;border-radius:18px;padding:18px;box-shadow:0 6px 20px #e59ab822;transition:.4s}
+.card:hover{transform:translateY(-4px)}
+.card em{font-size:2rem;font-style:normal;display:block}
+.card h3{margin:.2rem 0;font-family:"Cormorant Garamond",serif;font-size:1.3rem;color:#b25a80}
+.card p{margin:0;font-size:.95rem}
+.ph{height:150px;border-radius:12px;margin-bottom:10px;border:2px dashed var(--pd);display:flex;align-items:center;justify-content:center;color:#c88aa5;font-size:.85rem;background:#fff5f9 center/cover}
+.tl{border-left:2px dashed var(--pd);padding-left:16px;display:grid;gap:18px}
+#sky{background:linear-gradient(#2b2150,#4b3a7a 70%,#6b4a86);border-radius:22px;padding:34px 16px;color:#fff;position:relative;overflow:hidden}
+#sky h2{color:#ffe6a8}#sky .card{background:#ffffff1c;border-color:#ffffff33;color:#fff}#sky .card h3{color:#ffe6a8}
+.moon{position:absolute;right:18px;top:14px;font-size:2.6rem;filter:drop-shadow(0 0 14px #ffe6a8)}
+.row{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;align-items:flex-start}
+.box{flex:1 1 240px;text-align:center;background:#ffffffa8;border-radius:18px;padding:20px;border:1px solid #f1cfe0}
+.msg{margin-top:12px;min-height:3em;font-family:"Cormorant Garamond",serif;font-size:1.2rem}
+.env{position:relative;width:220px;height:140px;margin:70px auto 10px;background:#f4bcd2;border-radius:6px;cursor:pointer}
+.env .flap{position:absolute;top:0;left:0;right:0;height:80px;background:#e98fb1;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s;z-index:3}
+.env .pp{position:absolute;left:12px;right:12px;bottom:10px;height:110px;background:var(--c);border-radius:4px;padding:10px;font-size:.8rem;transition:transform .9s .4s;z-index:2;overflow:hidden}
+.env .fr{position:absolute;inset:0;background:#f4a9c4;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:4;border-radius:6px}
+.env.open .flap{transform:rotateX(180deg);z-index:1}.env.open .pp{transform:translateY(-95px);height:150px}
+#gift{font-size:4rem;background:none;box-shadow:none;padding:0;color:inherit;transition:.5s}#gift.open{transform:scale(1.25) rotate(-8deg)}
+#sk{height:200px;border-radius:14px;background:#2b2150;position:relative;overflow:hidden;cursor:crosshair;touch-action:manipulation}
+#sk span{position:absolute;color:#ffe6a8;animation:tw 2s infinite alternate;text-shadow:0 0 8px #ffe6a8;pointer-events:none}
+@keyframes tw{to{opacity:.4;transform:scale(.7)}}
+#cos{font-family:"Cormorant Garamond",serif;font-size:1.5rem;min-height:110px;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px}
+.fin{position:fixed;inset:0;z-index:60;background:radial-gradient(circle,#4b3a7a,#1f1640);color:#fff;overflow:auto;padding:60px 20px;opacity:0;pointer-events:none;transition:opacity 2s}
+.fin.on{opacity:1;pointer-events:auto}
+.fin .paper{background:#ffffff14;border-color:#ffffff33;color:#fff;max-width:640px;margin:0 auto}
+.fin h2{color:#ffe6a8;margin:26px 0 8px}
+.hid{display:none}
+.hh{position:fixed;z-index:70;pointer-events:none;user-select:none}
+</style></head><body class="lock">
+<canvas id="bg"></canvas>
+
+<div id="cover">
+<h1>Feliz cumpleaños, mi niña bonita ♡</h1>
+<p>Aunque hoy nos separen kilómetros, este pequeño universo digital está hecho para ti.</p>
+<button id="open">Abrir mi regalo</button>
+</div>
+
+<nav class="hid" id="nav"><a href="#carta">Carta</a><a href="#razones">Razones</a><a href="#aqui">Si estuvieras aquí</a><a href="#suenos">Sueños</a><a href="#sorpresas">Sorpresas</a><a href="#cositas">100 cositas</a><a href="#final">Final</a></nav>
+<button id="mus" class="hid">♪ Música</button>
+
+<main class="hid" id="main">
+<section id="carta" class="rv"><h2>Una carta para ti</h2><p class="sub">Escrita despacio, con el corazón en la mano</p>
+<div style="text-align:center"><button id="bl">Desplegar la carta</button></div>
+<div class="paper hid" id="paper" title="Toca para leer todo de una vez"></div></section>
+
+<section id="razones" class="rv"><h2>Razones por las que te quiero</h2><p class="sub">Toca cada corazón</p><div class="grid" id="rz"></div></section>
+
+
+
+<section id="aqui" class="rv"><h2>Si estuvieras aquí…</h2><p class="sub">Pequeños planes que me encantaría vivir contigo</p><div class="grid" id="aq" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"></div></section>
+
+<section id="suenos" class="rv"><div id="sky"><div class="moon">🌙</div><h2>Sueños futuros</h2><p class="sub" style="color:#fff">Sin prisa, sin presión, con mucha ilusión</p><div class="grid" id="sn" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"></div></div></section>
+
+<section id="sorpresas" class="rv"><h2>Sorpresas</h2><p class="sub">Todo aquí se puede tocar</p>
+<div class="row">
+<div class="box"><h3>Un secreto</h3><button id="sec">Revelar secreto</button><div class="msg" id="secm"></div></div>
+<div class="box"><h3>Un sobre</h3><div class="env" id="env"><div class="pp">Para ti, que haces mis días más bonitos: gracias por existir. Feliz cumpleaños ♡</div><div class="flap"></div><div class="fr"></div></div><small>Tócalo</small></div>
+<div class="box"><h3>Una cajita</h3><button id="gift">🎁</button><div class="msg" id="giftm">Ábrela…</div></div>
+<div class="box"><h3>Cariño al azar</h3><button id="rnd">Quiero un mimo</button><div class="msg" id="rndm"></div></div>
+<div class="box" style="flex-basis:100%"><h3>Enciende estrellas</h3><div id="sk"></div><div class="msg" id="skm">Toca el cielo: 0 estrellas</div></div>
+</div></section>
+
+<section id="cositas" class="rv"><h2>100 cositas bonitas</h2><p class="sub">Una por una, sin prisa</p>
+<div class="box" style="max-width:560px;margin:auto"><div id="cos">Toca “Siguiente” para empezar</div><small id="cnt">0 / 100</small><div style="margin-top:12px;display:flex;gap:10px;justify-content:center"><button id="pv">←</button><button id="nx">Siguiente</button></div></div></section>
+
+<section id="final" class="rv" style="text-align:center;padding-bottom:120px"><h2>Casi al final…</h2><p class="sub">Queda una sola cosa</p><button id="last" style="font-size:1.15rem">Una última cosita...</button></section>
+</main>
+
+<div class="fin" id="fin"><div class="paper" id="fp"></div><div style="text-align:center"><h2 id="ff" class="hid" style="font-size:3rem">Feliz cumpleaños, mi niña bonita ♡</h2><p id="fq" class="hid" style="font-family:'Cormorant Garamond',serif;font-size:1.3rem">Aunque hoy nos separen kilómetros, mi corazón ya sabe el camino hacia ti.</p><button id="back" class="hid">Volver al universo</button></div></div>
+
+<script>
+/* ====== EDITA AQUÍ ====== */
+var NAME="Yanina", SIGN="Con todo mi cariño,\ntuyo ♡";
+
+var LETTER="Mi querida "+NAME+",\n\nHoy quiero que el día gire un poquito alrededor de ti, como siempre debería ser. Feliz cumpleaños.\n\nNo sé bien cómo explicar lo especial que eres para mí, pero voy a intentarlo con calma. Conocerte ha sido una de las cosas más bonitas que me han pasado. Tus mensajes, tus risas, tus detalles pequeños y esa forma tuya de hacerme sentir cerca aunque nos separen kilómetros se han vuelto algo muy importante en mis días.\n\nA veces la distancia pesa, no lo voy a negar. Pero también me ha enseñado que querer a alguien es hacerle un lugar en la vida de todos los días, y tú ya tienes uno enorme en la mía. Pensar en ti me tranquiliza, me alegra y me da ganas de ser mejor.\n\nHoy deseo, de todo corazón, que seas inmensamente feliz. Que te rías mucho, que te sientas querida y que sepas lo valiosa que eres, no solo para mí, sino para el mundo que te rodea.\n\nY sueño con el día en que podamos estar juntos de verdad: mirarte a los ojos, darte un abrazo largo y celebrar contigo en persona. No tengo prisa, tengo ilusión. Y mientras llega ese día, quiero seguir cuidándote desde aquí.\n\nGracias por existir, por tu cariño y por dejarme ser parte de tu historia.\n\n"+SIGN;
+var RAZONES=["Por tu risa, que me alegra el día entero","Por tu ternura al hablar","Por escucharme de verdad","Por la forma bonita en que ves las cosas","Por tu paciencia con la distancia","Por los detalles que no espero","Por motivarme a ser mejor","Por tu sonrisa, hasta a través de una pantalla","Por ser auténtica","Por la calma que me das","Por tu valentía al querer a distancia","Por ser tú, simplemente tú"];
+
+var AQUI=[["🎂","Felicitarte en persona","Decirte feliz cumpleaños mirándote a los ojos y no a través de un mensaje."],["🎬","Una tarde de película","Manta, algo rico para picar y tu cabeza cerquita de mi hombro."],["🚶","Salir a caminar","Sin rumbo fijo, de la mano, hablando de todo y de nada."],["😄","Verte reír de verdad","Mientras hablamos de cualquier tontería, solo por ver cómo se te ilumina la cara."],["🤗","Un abrazo en un día difícil","De esos largos, que no piden explicaciones."],["🎈","Muchos cumpleaños juntos","Celebrar este día contigo, año tras año."]];
+var SUENOS=[["✨","Nuestro primer abrazo","Ese que llevamos tanto tiempo imaginando."],["🌃","Mirar las estrellas juntos","Y comprobar que son las mismas que miramos a distancia."],["🍰","Compartir una comida","Algo sencillo, pero juntos en la misma mesa."],["📷","Una foto de los dos","La primera de muchas, con una sonrisa enorme."],["🗺️","Conocer tu lugar","Y que me enseñes tus rincones favoritos."],["🏡","Días tranquilos","Sin prisas ni promesas grandes, solo construir con cariño."]];
+var SECRETOS=["Muchas veces me quedo mirando tu nombre en la pantalla, sonriendo sin darme cuenta.","Aprendí que se puede extrañar a alguien que todavía no se ha abrazado, y duele bonito.","Eres la primera persona en la que pienso cuando algo me alegra."];
+var MIMOS=["Recuerda beber agua y sonreír, que tu sonrisa me cuida.","Hoy mereces un descanso y mucho cariño.","Eres más fuerte y más valiosa de lo que crees.","Si hoy dudas de algo, piensa que alguien aquí cree mucho en ti.","Te mando un abrazo con todas mis ganas.","Estoy orgulloso de la persona que eres."];
+var COSITAS="Tu risa es mi sonido favorito.|Eres mi pensamiento más bonito del día.|Contigo, la distancia se siente más pequeña.|Tu nombre en mi pantalla me cambia el ánimo.|Eres ternura con forma de persona.|Me encanta cómo eres cuando te sientes tú misma.|Tus mensajes son pequeños amaneceres.|Gracias por existir tal como eres.|Hay algo en ti que calma mi mundo.|Tienes una forma única de hacerme sonreír.|Me gusta que seas auténtica.|Eres una de mis alegrías favoritas.|Pensar en ti es mi descanso.|Tu voz tiene un hogar en mis días.|Eres suave como una canción de cuna.|Me haces querer ser mejor persona.|Tu cariño llega lejos, muy lejos.|Contigo hasta lo simple se vuelve especial.|Eres mi buena noticia de cada día.|Me encanta lo bonito que piensas.|Tu sonrisa merece su propio cielo.|Eres curiosidad, dulzura y luz.|Cada charla contigo es un regalo.|Tu presencia se siente incluso a kilómetros.|Me gusta imaginar tus abrazos.|Eres la razón de muchas de mis sonrisas.|Tienes un corazón que se nota.|Contigo la espera vale la pena.|Me encanta tu manera de ver las cosas.|Eres mi lugar tranquilo.|Qué suerte coincidir contigo en este mundo.|Tus detalles pequeños son enormes para mí.|Eres delicada y fuerte a la vez.|Me haces sentir en casa sin estar contigo.|Tu felicidad me importa muchísimo.|Eres mi motivo para mirar el futuro con ilusión.|Tienes una luz que no se explica.|Me encanta cuando te emocionas por algo.|Eres tan bonita por dentro que se te nota por fuera.|Gracias por tu paciencia y tu cariño.|Contigo aprendo que esperar también es querer.|Tu manera de cuidar me conmueve.|Eres el mejor plan que no tiene fecha de fin.|Me gusta cómo suena “nosotros”.|Eres mi abrazo pendiente favorito.|Tu ternura es contagiosa.|Cada día contigo es un poquito más luminoso.|Me encanta que seas tan tú.|Eres un cuento que quiero seguir leyendo.|Mereces todo lo bonito del mundo.|Tus ocurrencias me alegran la tarde.|Eres paz y travesura en la misma sonrisa.|Quiero cuidarte, aunque sea desde lejos.|Tu compañía es mi cosa favorita.|Qué bonito es quererte.|Eres la canción que no me canso de repetir.|Contigo sueño en grande y con calma.|Me gusta tu forma de decir las cosas.|Eres un regalo que no esperaba y agradezco.|Tienes la magia de lo sencillo.|Me encanta descubrirte poco a poco.|Tu confianza es un tesoro para mí.|Eres bienvenida en todos mis pensamientos.|Tu cariño me abriga como una manta.|Eres mi estrella favorita, aunque esté lejos.|Me gusta que seas mi persona para contarlo todo.|Tu ilusión me contagia las ganas.|Contigo todo suena a promesa tranquila.|Eres el color que le faltaba a mis días.|Tu forma de escuchar es un abrazo.|Me emociona tu manera de soñar.|Qué hermosa coincidencia eres.|Siempre tengo algo bonito que contarte.|Tu cariño tiene un acento que adoro.|Eres alegría de las que se quedan.|Me encanta que seas mi motivo de espera.|Tus buenos días valen oro.|Tus buenas noches son mi final perfecto.|Eres mi calma en días de ruido.|Me haces sentir con mucha suerte a diario.|Tu corazón es de los que cuidan.|Eres una pequeña luz en mi cielo grande.|Contigo el tiempo pasa dulce.|Me encanta lo que despiertas en mí.|Tu sonrisa vale más que mil distancias.|Eres mi suerte favorita.|Me gusta quererte con calma y con ganas.|Tu nombre me sabe a ternura.|Eres mi sueño más bonito estando despierto.|Gracias por dejarme entrar en tu mundo.|Cada mensaje tuyo es una pequeña fiesta.|Me haces creer en lo bonito que viene.|Eres inspiración para mis días.|Tu cariño llega como lluvia suave.|Si el cariño midiera kilómetros, estaríamos cerquita.|Me encanta tu dulzura sin esfuerzo.|Eres un “sí” a todo lo bueno de la vida.|Quiero muchos más días contigo.|Tu luz llega hasta mi pantalla.|Y aun así, siempre quiero decirte más.".split("|");
+var FINAL="Mi niña bonita,\n\nLlegaste hasta aquí y eso significa que ya recorriste todo este rincón que hice pensando en ti. Ojalá hayas sentido, aunque sea un poquito, lo mucho que me importas.\n\nHoy no puedo darte un abrazo ni soplar contigo las velas, pero sí puedo prometerte algo sencillo: seguiré aquí, escribiéndote, escuchándote y cuidándote con todo mi cariño, hasta que llegue el día en que nos encontremos.\n\nQue este nuevo año de vida te llene de risas, de calma, de sueños cumplidos y de personas que te quieran tanto como yo. Mereces cada cosa buena que te pase.\n\nGracias por ser tú. Gracias por dejarme quererte.\n\n"+SIGN;
+/* ====== FIN EDICIÓN ====== */
+
+var $=function(s){return document.querySelector(s)};
+function el(h,c,p){var d=document.createElement(h);d.className=c||"";if(p)p.appendChild(d);return d}
+function cards(id,a){a.forEach(function(x){var c=el("div","card rv",$(id));c.innerHTML="<em>"+x[0]+"</em><h3>"+x[1]+"</h3><p>"+x[2]+"</p>"})}
+function burst(x,y,ch){for(var i=0;i<16;i++){var s=el("span","hh",document.body);s.textContent=ch||"♡";s.style.cssText+="left:"+x+"px;top:"+y+"px;color:#e07aa3;font-size:"+(14+Math.random()*16)+"px";var a=Math.random()*6.28,d=60+Math.random()*90;s.animate([{transform:"translate(0,0)",opacity:1},{transform:"translate("+Math.cos(a)*d+"px,"+(Math.sin(a)*d-40)+"px)",opacity:0}],{duration:1200,easing:"ease-out"}).onfinish=function(e){return function(){e.remove()}}(s)}}
+function center(n){var r=n.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2)}
+function type(node,txt,done){var i=0,stop=false;node.textContent="";node.onclick=function(){stop=true};(function t(){if(stop){node.textContent=txt;return done&&done()}node.textContent=txt.slice(0,++i);if(i<txt.length)setTimeout(t,22);else done&&done()})()}
+
+/* fondo */
+var cv=$("#bg"),cx=cv.getContext("2d"),P=[];
+function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();addEventListener("resize",rs);
+for(var i=0;i<38;i++)P.push({x:Math.random(),y:Math.random(),s:10+Math.random()*16,v:.0004+Math.random()*.0007,t:Math.random()<.5?"♡":"✦",a:.25+Math.random()*.4,o:Math.random()*6});
+(function f(t){cx.clearRect(0,0,cv.width,cv.height);P.forEach(function(p){p.y-=p.v;if(p.y<-.05)p.y=1.05;cx.globalAlpha=p.a*(.6+.4*Math.sin(t/900+p.o));cx.fillStyle=p.t=="♡"?"#e59ab8":"#c9a24b";cx.font=p.s+"px serif";cx.fillText(p.t,p.x*cv.width+Math.sin(t/2000+p.o)*14,p.y*cv.height)});requestAnimationFrame(f)})(0);
+
+/* música suave (opcional, generada en el navegador) */
+var ac,tm,on=false,N=[261.6,329.6,392,440,392,329.6,293.7,349.2,440,523.3,440,392],ni=0;
+function note(){var o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.value=N[ni++%N.length];g.gain.setValueAtTime(0,ac.currentTime);g.gain.linearRampToValueAtTime(.05,ac.currentTime+.2);g.gain.exponentialRampToValueAtTime(.0005,ac.currentTime+2);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+2.1)}
+$("#mus").onclick=function(){try{if(!ac)ac=new (window.AudioContext||window.webkitAudioContext)();on=!on;if(on){ac.resume();note();tm=setInterval(note,700)}else clearInterval(tm);this.textContent=on?"♪ Música: sí":"♪ Música"}catch(e){}};
+
+/* portada */
+$("#open").onclick=function(){$("#cover").classList.add("out");["#main","#nav","#mus"].forEach(function(s){$(s).classList.remove("hid")});document.body.classList.remove("lock");setTimeout(function(){$("#carta").scrollIntoView()},900);io.observe&&document.querySelectorAll(".rv").forEach(function(n){io.observe(n)})};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.12});
+
+/* carta */
+$("#bl").onclick=function(){this.classList.add("hid");var p=$("#paper");p.classList.remove("hid");type(p,LETTER)};
+
+/* razones */
+RAZONES.forEach(function(r,i){var f=el("div","flip",$("#rz"));f.innerHTML="<div><b>"+(i%3?"♡":"❀")+"</b><i>"+r+"</i></div>";f.onclick=function(){f.classList.toggle("on");if(f.classList.contains("on"))center(f)}});
+
+/* momentos */
+
+cards("#aq",AQUI);cards("#sn",SUENOS);
+
+/* sorpresas */
+var si=0;$("#sec").onclick=function(){$("#secm").textContent=SECRETOS[si++%SECRETOS.length];center(this)};
+$("#env").onclick=function(){this.classList.toggle("open")};
+$("#gift").onclick=function(){this.classList.toggle("open");$("#giftm").textContent=this.classList.contains("open")?"Dentro hay un abrazo enorme, guardado para el día que nos veamos ♡":"Ábrela…";if(this.classList.contains("open"))center(this)};
+$("#rnd").onclick=function(){$("#rndm").textContent=MIMOS[Math.floor(Math.random()*MIMOS.length)];center(this)};
+var ns=0;$("#sk").onclick=function(e){var r=this.getBoundingClientRect(),s=el("span","",this);s.textContent="✦";s.style.left=(e.clientX-r.left-8)+"px";s.style.top=(e.clientY-r.top-10)+"px";s.style.fontSize=(14+Math.random()*18)+"px";ns++;$("#skm").textContent=ns>=8?"Con "+ns+" estrellas ya armaste un cielo entero: así de grande es lo que siento por ti ✨":"Toca el cielo: "+ns+(ns==1?" estrella":" estrellas")};
+
+/* 100 cositas */
+var ci=-1;function sh(){var c=$("#cos");c.style.opacity=0;setTimeout(function(){c.textContent=COSITAS[ci]||"Toca “Siguiente” para empezar";c.style.opacity=1},200);$("#cos").style.transition="opacity .4s";$("#cnt").textContent=(ci+1)+" / 100"}
+$("#nx").onclick=function(){ci=(ci+1)%100;sh();center(this)};$("#pv").onclick=function(){ci=Math.max(0,ci-1);sh()};
+
+/* final */
+$("#last").onclick=function(){var f=$("#fin");f.classList.add("on");document.body.classList.add("lock");$("#ff").classList.add("hid");$("#fq").classList.add("hid");$("#back").classList.add("hid");
+type($("#fp"),FINAL,function(){$("#ff").classList.remove("hid");$("#fq").classList.remove("hid");$("#back").classList.remove("hid");$("#ff").scrollIntoView({behavior:"smooth"})});
+var n=0,h=setInterval(function(){if(!f.classList.contains("on")||++n>140)return clearInterval(h);var s=el("span","hh",document.body);s.textContent=["♡","✦","❀"][n%3];s.style.cssText+="left:"+Math.random()*100+"vw;top:-30px;font-size:"+(14+Math.random()*18)+"px;color:"+(n%2?"#ffb8d2":"#ffe6a8");s.animate([{transform:"translateY(0)",opacity:1},{transform:"translateY("+(innerHeight+60)+"px)",opacity:.2}],{duration:5000+Math.random()*3000}).onfinish=function(){s.remove()}},260)};
+$("#back").onclick=function(){$("#fin").classList.remove("on");document.body.classList.remove("lock")};
+</script></body></html>
